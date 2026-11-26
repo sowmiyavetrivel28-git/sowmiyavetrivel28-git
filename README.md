@@ -1,8 +1,8 @@
 # Hi there, I'm Sowmiya M 👋
 
-🎓 **B.E. Computer Science Graduate** | DATA ANALYST
+🎓 **B.E. Computer Science Graduate** 
 
-📊 **Aspiring Data Analyst | SQL • Power BI • Python • Excel • Tableau • n8n Automation**
+📊 **Data Analyst | SQL • Power BI • Python • Excel • Tableau • n8n Automation**
 
 ---
 
