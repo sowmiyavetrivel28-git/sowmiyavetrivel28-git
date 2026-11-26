@@ -1,4 +1,4 @@
-# Hi there, I'm Sowmiya M 👋
+# Hi there, I'm SOWMIYA M 👋
 
 🎓 **B.E. Computer Science Graduate** 
 
