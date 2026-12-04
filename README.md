@@ -2,7 +2,7 @@
 
 🎓 **B.E. Computer Science Graduate** 
 
-📊 **Data Analyst | SQL • Power BI • Python • Excel • Tableau • n8n Automation**
+📊 **Data Analyst | SQL • Power BI • Python • Excel • Tableau • n8n Automation** 
 
 ---
 
