@@ -105,11 +105,11 @@ Python programs for data cleaning, analysis, visualization, and automation.
 
 ## 📫 Connect With Me
 
-💼 **LinkedIn:www.linkedin.com/in/sowmiya-m-06a359418
+💼 LinkedIn:www.linkedin.com/in/sowmiya-m-06a359418
 
-🐙 **GitHub:sowmiyavetrivel28-git
+🐙 GitHub:sowmiyavetrivel28-git
 
-📧 **Email:sowmiyavetrivel28@gmail.com
+📧 Email:sowmiyavetrivel28@gmail.com
 
 📊 Data Analyst Portfolio:https://sowmiyam-data-analyst.lovable.app
 
